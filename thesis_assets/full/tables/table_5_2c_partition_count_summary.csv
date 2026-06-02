@@ -1,0 +1,4 @@
+k,temporal_wins,avg_temporal_vs_hash_cost_reduction_pct,avg_temporal_vs_hash_recent_pct,avg_temporal_vs_structure_recent_pct
+4,0/6,29.93,32.11,-0.30
+8,0/6,24.88,26.91,1.56
+16,0/6,17.66,20.13,1.87

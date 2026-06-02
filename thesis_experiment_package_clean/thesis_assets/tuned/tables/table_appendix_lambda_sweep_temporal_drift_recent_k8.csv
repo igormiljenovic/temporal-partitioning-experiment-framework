@@ -1,0 +1,4 @@
+lambda,avg_query_cost_mean,avg_query_cost_ci95,remote_ratio_mean,remote_ratio_ci95,partition_imbalance_mean
+0.01,723.458,47.686,0.5847,0.0225,1.120
+0.05,679.337,48.942,0.5418,0.0259,1.120
+0.10,747.308,41.467,0.6082,0.0124,1.120

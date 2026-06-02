@@ -1,0 +1,7 @@
+method,wins,total_feasible_conditions,win_rate
+hash,5,18,0.277778
+random,0,12,0.000000
+structure_greedy,6,18,0.333333
+temporal_aware,6,18,0.333333
+temporal_no_activity_order,1,18,0.055556
+temporal_no_recency,6,18,0.333333

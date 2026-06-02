@@ -1,0 +1,60 @@
+{
+  "global": {
+    "num_seeds": 2,
+    "query_count": 60,
+    "local_cost": 1,
+    "remote_costs": [
+      5,
+      10,
+      20
+    ]
+  },
+  "datasets": [
+    {
+      "name": "community_hotspot",
+      "type": "synthetic_community",
+      "num_nodes": 400,
+      "num_edges": 9000,
+      "num_communities": 8,
+      "max_time": 365,
+      "intra_community_prob": 0.82,
+      "hotspot_recent_bias": 0.72
+    }
+  ],
+  "workloads": [
+    {
+      "name": "recent",
+      "profile": "recent",
+      "seed_offset": 1000
+    },
+    {
+      "name": "mixed",
+      "profile": "mixed",
+      "seed_offset": 2000
+    },
+    {
+      "name": "historical",
+      "profile": "historical",
+      "seed_offset": 3000
+    }
+  ],
+  "partition_counts": [
+    4
+  ],
+  "partitioners": [
+    "hash",
+    "random",
+    "structure_greedy",
+    "temporal_aware",
+    "temporal_no_recency",
+    "temporal_no_activity_order",
+    "temporal_no_balance"
+  ],
+  "temporal_params": {
+    "base_weight": 0.2,
+    "balance_tolerance": 1.1,
+    "lambda_values": [
+      0.001
+    ]
+  }
+}

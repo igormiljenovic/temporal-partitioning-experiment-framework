@@ -1,0 +1,8 @@
+method,unconstrained_win_rate_pct,feasible_win_rate_pct,avg_cost_reduction_vs_hash_pct,avg_remote_ratio_reduction_vs_hash_pct,avg_imbalance
+hash,0.00,0.00,,,
+random,0.00,0.00,0.01,0.01,1.220
+structure_greedy,0.00,83.33,24.99,28.25,1.115
+temporal_aware,0.00,0.00,24.16,27.35,1.115
+temporal_no_activity_order,0.00,16.67,24.07,27.36,1.115
+temporal_no_balance,100.00,,67.59,76.55,5.787
+temporal_no_recency,0.00,83.33,24.99,28.25,1.115

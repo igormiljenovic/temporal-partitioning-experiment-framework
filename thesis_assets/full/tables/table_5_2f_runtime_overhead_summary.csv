@@ -1,0 +1,8 @@
+method,avg_partition_runtime_sec,avg_partition_runtime_ms,min_partition_runtime_sec,max_partition_runtime_sec,runtime_vs_hash_x
+hash,0.000029,0.029,0.000025,0.000036,1.0
+random,0.000148,0.148,0.000126,0.000174,5.0
+structure_greedy,0.024458,24.458,0.018582,0.035085,832.2
+temporal_aware,0.024802,24.802,0.018364,0.036181,843.9
+temporal_no_activity_order,0.025775,25.775,0.020170,0.033018,877.0
+temporal_no_balance,0.034755,34.755,0.021194,0.051127,1182.6
+temporal_no_recency,0.024417,24.417,0.017368,0.034912,830.8

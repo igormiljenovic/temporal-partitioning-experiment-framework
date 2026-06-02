@@ -1,0 +1,7 @@
+method,avg_query_cost_mean,avg_remote_ratio_mean,avg_imbalance_mean
+structure_greedy,4792.599500,0.586568,1.115417
+temporal_no_recency,4792.599500,0.586568,1.115417
+temporal_aware,4937.136000,0.567853,1.113889
+temporal_no_activity_order,4997.715000,0.576751,1.112130
+hash,5962.462833,0.773670,1.000000
+random,6380.732917,0.812616,1.147083

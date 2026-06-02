@@ -1,0 +1,13 @@
+dataset,workload,k,method,lambda,avg_query_cost_mean,avg_query_cost_ci95,remote_ratio_mean,remote_ratio_ci95
+community_hotspot,recent,8,hash,0.00,1350.627,59.922,0.8737,0.0058
+community_hotspot,recent,8,structure_greedy,0.00,766.836,74.988,0.4472,0.0471
+community_hotspot,recent,8,temporal_aware,0.10,709.173,62.745,0.4064,0.0399
+community_hotspot,mixed,8,hash,0.00,5683.257,378.799,0.8763,0.0035
+community_hotspot,mixed,8,structure_greedy,0.00,3199.836,405.363,0.4429,0.0516
+community_hotspot,mixed,8,temporal_aware,0.10,3061.239,292.481,0.4216,0.0422
+temporal_drift,recent,8,hash,0.00,953.789,54.946,0.8065,0.0079
+temporal_drift,recent,8,structure_greedy,0.00,900.440,47.791,0.7559,0.0156
+temporal_drift,recent,8,temporal_aware,0.05,679.337,48.942,0.5418,0.0259
+temporal_drift,historical,8,hash,0.00,10192.904,581.972,0.6239,0.0078
+temporal_drift,historical,8,structure_greedy,0.00,11564.081,602.016,0.7238,0.0146
+temporal_drift,historical,8,temporal_aware,0.10,12244.997,617.809,0.7727,0.0045

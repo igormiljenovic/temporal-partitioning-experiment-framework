@@ -1,0 +1,8 @@
+method,feasible_conditions,feasible_rate_pct,avg_imbalance
+hash,18/18,100.00,1.000
+random,12/18,66.67,1.220
+structure_greedy,18/18,100.00,1.115
+temporal_aware,18/18,100.00,1.114
+temporal_no_activity_order,18/18,100.00,1.112
+temporal_no_balance,0/18,0.00,4.275
+temporal_no_recency,18/18,100.00,1.115

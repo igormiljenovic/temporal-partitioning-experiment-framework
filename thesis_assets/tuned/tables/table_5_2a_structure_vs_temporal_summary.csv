@@ -1,0 +1,4 @@
+scope,temporal_better_conditions,avg_temporal_minus_structure_pct,best_temporal_advantage_pct,worst_temporal_gap_pct
+community_hotspot,4/9,0.71,-7.52,6.38
+temporal_drift,3/9,-4.70,-33.21,7.06
+overall,7/18,-1.99,-33.21,7.06

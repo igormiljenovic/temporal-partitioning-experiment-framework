@@ -1,0 +1,4 @@
+workload,temporal_wins,structure_wins,hash_wins,avg_temporal_vs_hash_cost_reduction_pct,avg_temporal_vs_structure_delta_pct,avg_temporal_vs_hash_remote_ratio_reduction_pct
+recent,4/6,1,0,37.09,13.77,42.16
+mixed,1/6,2,3,9.98,-4.19,10.56
+historical,1/6,3,2,14.26,-3.60,15.64

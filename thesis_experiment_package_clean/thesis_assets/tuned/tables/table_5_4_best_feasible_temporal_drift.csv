@@ -1,0 +1,10 @@
+workload,k,best_method,best_lambda,avg_query_cost,remote_ratio,imbalance
+historical,4,hash,0.000000,8942.807,0.534,1.000
+historical,8,hash,0.000000,10192.904,0.624,1.000
+historical,16,structure_greedy,0.000000,12726.416,0.808,1.120
+mixed,4,hash,0.000000,3702.177,0.489,1.000
+mixed,8,hash,0.000000,4205.397,0.570,1.000
+mixed,16,hash,0.000000,5544.621,0.787,1.000
+recent,4,temporal_aware,0.050000,514.907,0.385,1.103
+recent,8,temporal_aware,0.050000,679.337,0.542,1.120
+recent,16,temporal_no_activity_order,0.050000,795.383,0.654,1.120

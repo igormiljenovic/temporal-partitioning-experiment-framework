@@ -1,0 +1,7 @@
+method,n,avg_cost_reduction_vs_hash_pct,avg_remote_ratio_reduction_vs_hash_pct,avg_imbalance
+temporal_no_balance,18,52.147834,59.787831,4.274537
+temporal_aware,18,20.443959,22.785279,1.113889
+temporal_no_activity_order,18,19.383573,21.691810,1.112130
+structure_greedy,18,18.791077,20.917792,1.115417
+temporal_no_recency,18,18.791077,20.917792,1.115417
+random,18,-11.224920,-13.356334,1.220278

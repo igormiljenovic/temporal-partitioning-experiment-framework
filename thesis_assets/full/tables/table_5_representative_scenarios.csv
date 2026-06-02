@@ -1,0 +1,5 @@
+dataset,workload,k,method,lambda,avg_query_cost_mean,avg_query_cost_ci95,remote_ratio_mean,remote_ratio_ci95
+community_hotspot,recent,8,hash,0.00,1350.627,59.922,0.8737,0.0058
+community_hotspot,recent,8,structure_greedy,0.00,767.976,75.942,0.4481,0.0481
+community_hotspot,mixed,8,hash,0.00,5683.257,378.799,0.8763,0.0035
+community_hotspot,mixed,8,structure_greedy,0.00,3201.972,408.192,0.4432,0.0520

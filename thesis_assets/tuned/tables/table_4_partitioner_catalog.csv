@@ -1,0 +1,8 @@
+method,type,notes
+hash,baseline,Deterministic modulo assignment; perfectly balanced.
+random,baseline,Random assignment control baseline.
+structure_greedy,strong static baseline,Greedy affinity without temporal recency.
+temporal_aware,proposed,Greedy affinity with exponential temporal decay.
+temporal_no_recency,ablation,Temporal method without recency term.
+temporal_no_activity_order,ablation,Temporal method without activity-based ordering.
+temporal_no_balance,ablation,Temporal method without balance constraint.

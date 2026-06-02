@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="620" viewBox="0 0 940 620">
+<style>text{font-family:Arial,Helvetica,sans-serif;font-size:12px;} .title{font-size:16px;font-weight:bold;} .axis{stroke:#222;stroke-width:1;} .grid{stroke:#ddd;stroke-width:1;} .legend{font-size:11px;} </style>
+<text class="title" x="470.0" y="30" text-anchor="middle">Lambda Sensitivity: temporal_drift recent, k=8, temporal_aware</text>
+<line class="axis" x1="90" y1="540" x2="900" y2="540"/>
+<line class="axis" x1="90" y1="70" x2="90" y2="540"/>
+<line class="grid" x1="90.00" y1="70" x2="90.00" y2="540"/>
+<line class="grid" x1="90" y1="540.00" x2="900" y2="540.00"/>
+<text x="90.00" y="558" text-anchor="middle">-0.004</text>
+<text x="82" y="544.00" text-anchor="end">673</text>
+<line class="grid" x1="252.00" y1="70" x2="252.00" y2="540"/>
+<line class="grid" x1="90" y1="446.00" x2="900" y2="446.00"/>
+<text x="252.00" y="558" text-anchor="middle">0.020</text>
+<text x="82" y="450.00" text-anchor="end">689</text>
+<line class="grid" x1="414.00" y1="70" x2="414.00" y2="540"/>
+<line class="grid" x1="90" y1="352.00" x2="900" y2="352.00"/>
+<text x="414.00" y="558" text-anchor="middle">0.043</text>
+<text x="82" y="356.00" text-anchor="end">705</text>
+<line class="grid" x1="576.00" y1="70" x2="576.00" y2="540"/>
+<line class="grid" x1="90" y1="258.00" x2="900" y2="258.00"/>
+<text x="576.00" y="558" text-anchor="middle">0.067</text>
+<text x="82" y="262.00" text-anchor="end">721</text>
+<line class="grid" x1="738.00" y1="70" x2="738.00" y2="540"/>
+<line class="grid" x1="90" y1="164.00" x2="900" y2="164.00"/>
+<text x="738.00" y="558" text-anchor="middle">0.090</text>
+<text x="82" y="168.00" text-anchor="end">738</text>
+<line class="grid" x1="900.00" y1="70" x2="900.00" y2="540"/>
+<line class="grid" x1="90" y1="70.00" x2="900" y2="70.00"/>
+<text x="900.00" y="558" text-anchor="middle">0.114</text>
+<text x="82" y="74.00" text-anchor="end">754</text>
+<polyline fill="none" stroke="#E15759" stroke-width="2" points="183.46,246.60 460.38,500.83 806.54,109.17"/>
+<circle cx="183.46" cy="246.60" r="5" fill="#E15759"/>
+<text x="191.46" y="238.60" class="legend">lambda=0.01</text>
+<circle cx="460.38" cy="500.83" r="5" fill="#E15759"/>
+<text x="468.38" y="492.83" class="legend">lambda=0.05</text>
+<circle cx="806.54" cy="109.17" r="5" fill="#E15759"/>
+<text x="814.54" y="101.17" class="legend">lambda=0.10</text>
+<text x="495.0" y="600" text-anchor="middle">Lambda decay</text>
+<text x="20" y="305.0" transform="rotate(-90,20,305.0)" text-anchor="middle">Average Query Cost</text>
+</svg>

@@ -1,0 +1,10 @@
+workload,k,best_method,best_lambda,avg_query_cost,remote_ratio,imbalance
+historical,4,structure_greedy,0.000000,11065.514,0.688,1.110
+historical,8,structure_greedy,0.000000,12708.416,0.807,1.120
+historical,16,structure_greedy,0.000000,13472.606,0.862,1.120
+mixed,4,structure_greedy,0.000000,4919.216,0.688,1.110
+mixed,8,structure_greedy,0.000000,5651.141,0.807,1.120
+mixed,16,structure_greedy,0.000000,5987.513,0.861,1.120
+recent,4,temporal_no_activity_order,0.050000,783.640,0.638,1.110
+recent,8,temporal_no_activity_order,0.050000,893.317,0.742,1.120
+recent,16,temporal_no_activity_order,0.010000,963.031,0.809,1.120

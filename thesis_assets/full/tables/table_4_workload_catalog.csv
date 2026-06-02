@@ -1,0 +1,4 @@
+workload,profile,seed_offset,description
+recent,recent,1000,End time sampled near timeline end; short windows.
+mixed,mixed,2000,End time across full timeline; mixed window sizes.
+historical,historical,3000,End time in later timeline; broad windows covering long history.

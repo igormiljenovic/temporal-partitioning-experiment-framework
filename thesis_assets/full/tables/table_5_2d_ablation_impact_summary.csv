@@ -1,0 +1,4 @@
+ablation,change,mean_delta_vs_temporal_pct,better_worse_equal,max_worse_delta_pct,max_worse_scenario,max_better_delta_pct,max_better_scenario,avg_imbalance,feasible_conditions
+temporal_no_recency,remove recency,-1.64,15/3/0,5.55,uniform_control|recent|k=16,-7.81,community_hotspot|mixed|k=4,1.115,18/18
+temporal_no_activity_order,remove activity order,0.21,9/9/0,2.55,community_hotspot|historical|k=16,-2.70,uniform_control|recent|k=8,1.115,18/18
+temporal_no_balance,remove balance,-55.30,18/0/0,-42.72,community_hotspot|recent|k=4,-67.23,uniform_control|historical|k=4,5.787,0/18

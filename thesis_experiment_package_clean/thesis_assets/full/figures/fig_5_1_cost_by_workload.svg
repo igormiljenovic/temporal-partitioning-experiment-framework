@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="760" viewBox="0 0 1280 760">
+<style>text{font-family:Arial,Helvetica,sans-serif;font-size:12px;} .title{font-size:16px;font-weight:bold;} .axis{stroke:#222;stroke-width:1;} .grid{stroke:#ddd;stroke-width:1;} .legend{font-size:11px;} </style>
+<text class="title" x="640.0" y="30" text-anchor="middle">Avg Query Cost by Dataset, Workload, and Method (feasible)</text>
+<line class="axis" x1="80" y1="680" x2="1240" y2="680"/>
+<line class="axis" x1="80" y1="70" x2="80" y2="680"/>
+<line class="grid" x1="80" y1="680.00" x2="1240" y2="680.00"/>
+<text x="72" y="684.00" text-anchor="end">146</text>
+<line class="grid" x1="80" y1="578.33" x2="1240" y2="578.33"/>
+<text x="72" y="582.33" text-anchor="end">2455</text>
+<line class="grid" x1="80" y1="476.67" x2="1240" y2="476.67"/>
+<text x="72" y="480.67" text-anchor="end">4765</text>
+<line class="grid" x1="80" y1="375.00" x2="1240" y2="375.00"/>
+<text x="72" y="379.00" text-anchor="end">7074</text>
+<line class="grid" x1="80" y1="273.33" x2="1240" y2="273.33"/>
+<text x="72" y="277.33" text-anchor="end">9383</text>
+<line class="grid" x1="80" y1="171.67" x2="1240" y2="171.67"/>
+<text x="72" y="175.67" text-anchor="end">11693</text>
+<line class="grid" x1="80" y1="70.00" x2="1240" y2="70.00"/>
+<text x="72" y="74.00" text-anchor="end">14002</text>
+<rect x="97.83" y="628.11" width="30.32" height="51.89" fill="#4E79A7"/>
+<rect x="133.50" y="652.27" width="30.32" height="27.73" fill="#59A14F"/>
+<rect x="169.17" y="651.53" width="30.32" height="28.47" fill="#E15759"/>
+<rect x="204.83" y="651.43" width="30.32" height="28.57" fill="#F28E2B"/>
+<text x="169.17" y="698" text-anchor="middle">recent</text>
+<text x="169.17" y="714" text-anchor="middle" class="legend">community_hotspot</text>
+<rect x="294.17" y="441.43" width="30.32" height="238.57" fill="#4E79A7"/>
+<rect x="329.83" y="544.07" width="30.32" height="135.93" fill="#59A14F"/>
+<rect x="365.50" y="537.75" width="30.32" height="142.25" fill="#E15759"/>
+<rect x="401.17" y="535.23" width="30.32" height="144.77" fill="#F28E2B"/>
+<text x="365.50" y="698" text-anchor="middle">mixed</text>
+<text x="365.50" y="714" text-anchor="middle" class="legend">community_hotspot</text>
+<rect x="490.50" y="123.06" width="30.32" height="556.94" fill="#4E79A7"/>
+<rect x="526.17" y="361.14" width="30.32" height="318.86" fill="#59A14F"/>
+<rect x="561.83" y="346.67" width="30.32" height="333.33" fill="#E15759"/>
+<rect x="597.50" y="341.79" width="30.32" height="338.21" fill="#F28E2B"/>
+<text x="561.83" y="698" text-anchor="middle">historical</text>
+<text x="561.83" y="714" text-anchor="middle" class="legend">community_hotspot</text>
+<rect x="686.83" y="641.89" width="30.32" height="38.11" fill="#4E79A7"/>
+<rect x="722.50" y="645.24" width="30.32" height="34.76" fill="#59A14F"/>
+<rect x="758.17" y="647.17" width="30.32" height="32.83" fill="#E15759"/>
+<rect x="793.83" y="647.69" width="30.32" height="32.31" fill="#F28E2B"/>
+<text x="758.17" y="698" text-anchor="middle">recent</text>
+<text x="758.17" y="714" text-anchor="middle" class="legend">uniform_control</text>
+<rect x="883.17" y="424.56" width="30.32" height="255.44" fill="#4E79A7"/>
+<rect x="918.83" y="443.44" width="30.32" height="236.56" fill="#59A14F"/>
+<rect x="954.50" y="439.58" width="30.32" height="240.42" fill="#E15759"/>
+<rect x="990.17" y="439.80" width="30.32" height="240.20" fill="#F28E2B"/>
+<text x="954.50" y="698" text-anchor="middle">mixed</text>
+<text x="954.50" y="714" text-anchor="middle" class="legend">uniform_control</text>
+<rect x="1079.50" y="97.73" width="30.32" height="582.27" fill="#4E79A7"/>
+<rect x="1115.17" y="139.84" width="30.32" height="540.16" fill="#59A14F"/>
+<rect x="1150.83" y="132.21" width="30.32" height="547.79" fill="#E15759"/>
+<rect x="1186.50" y="133.06" width="30.32" height="546.94" fill="#F28E2B"/>
+<text x="1150.83" y="698" text-anchor="middle">historical</text>
+<text x="1150.83" y="714" text-anchor="middle" class="legend">uniform_control</text>
+<rect x="980" y="80" width="12" height="12" fill="#4E79A7"/>
+<text x="998" y="90" class="legend">hash</text>
+<rect x="980" y="100" width="12" height="12" fill="#59A14F"/>
+<text x="998" y="110" class="legend">structure_greedy</text>
+<rect x="980" y="120" width="12" height="12" fill="#E15759"/>
+<text x="998" y="130" class="legend">temporal_aware</text>
+<rect x="980" y="140" width="12" height="12" fill="#F28E2B"/>
+<text x="998" y="150" class="legend">temporal_no_activity_order</text>
+<text x="660.0" y="740" text-anchor="middle">Workload (grouped by dataset)</text>
+<text x="20" y="375.0" transform="rotate(-90,20,375.0)" text-anchor="middle">Average Query Cost</text>
+</svg>

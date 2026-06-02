@@ -1,0 +1,8 @@
+metric,definition,chapter_use
+avg_local_accesses,Mean number of local edge accesses per query.,Chapter 5 (locality analysis)
+avg_remote_accesses,Mean number of remote edge accesses per query.,Chapter 5 (communication overhead)
+remote_ratio,Remote accesses divided by total accesses.,Chapter 3 and Chapter 5
+locality_ratio,Local accesses divided by total accesses.,Chapter 5
+avg_query_cost,Weighted query cost using local_cost and remote_cost.,Primary metric in Chapter 5
+partition_imbalance,Largest partition size divided by average partition size.,Chapter 4 and Chapter 5 feasibility
+partition_runtime_sec,Partitioning preprocessing runtime in seconds.,Chapter 5 overhead discussion

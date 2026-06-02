@@ -1,0 +1,10 @@
+Component,Setting
+Seeds,12
+Queries per workload,250
+Cost model,"local_cost=1, remote_costs=[5, 10, 20]"
+Partition counts,"[4, 8, 16]"
+Partition methods,"hash, random, structure_greedy, temporal_aware, temporal_no_recency, temporal_no_activity_order, temporal_no_balance"
+Temporal lambda values,"[0.001, 0.01, 0.05]"
+Balance tolerance,1.1
+Workloads,"recent, mixed, historical"
+Datasets,"community_hotspot: community/hotspot, nodes=400, edges=9000, communities=8, max_time=365 ; uniform_control: synthetic_uniform, nodes=400, edges=9000, max_time=365"
